@@ -65,20 +65,20 @@ lang: ru
 
 Все проекты доступны в моем личном репозитории: **[github.com/mikiway902](https://github.com/mikiway902)**
 
-* **[Пэт-проект обучения нейронной сети для прогнозирования оценок винных сомелье](https://github.com/mikiway902/WinePriceProgTorch)**
-    * Использование библиотеки РуТоorch машинного обучения.
+* **[Расчет и проектирование радиоуправляемого планера DLG](https://github.com/mikiway902/RC-DLG-Glider)**
+    * Расчет геометрии крыла размахом 1,98 м и построение 3D-модели из 13 деталей в CadQuery. [Расчет в Jupyter Notebook](https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb) · [Общий вид сборки](https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png).
 * **[Вычисление функции приведенной плотности потока массы газа](https://github.com/mikiway902/PyFlowDensityCalc)**
     * Использование тензорных вычислений РуTorch, построение графиков.
 * **[Расчет параметров истечения газа из замкнутого объема](https://github.com/mikiway902/TankPressureCalc)**
     * Расчет при избыточном внутреннем давлении, построение графиков.
-* **[Расчет и проектирование радиоуправляемого планера DLG](https://github.com/mikiway902/RC-DLG-Glider)**
-    * Расчет геометрии крыла размахом 1,98 м и построение 3D-модели из 13 деталей в CadQuery. [Расчет в Jupyter Notebook](https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb) · [Общий вид сборки](https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png).
+* **[Пэт-проект обучения нейронной сети для прогнозирования оценок винных сомелье](https://github.com/mikiway902/WinePriceProgTorch)**
+    * Использование библиотеки РуТоorch машинного обучения.
 
 #### Курсовые проекты
 
-* **[Расчет и проектирование осевого компрессора](https://github.com/mikiway902/Compressors_Kurs_Final)**
-    * Подбор параметров компрессора, расчет 13 ступеней и профилирование лопаток. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb).
 * **[Расчет цикла одновального ТВД и проектирование двухступенчатой турбины](https://github.com/mikiway902/Turbinis-Curs)**
     * Газодинамический расчет ступеней турбины, построение профилей лопаток и проверка прочности. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb).
+* **[Расчет и проектирование осевого компрессора](https://github.com/mikiway902/Compressors_Kurs_Final)**
+    * Подбор параметров компрессора, расчет 13 ступеней и профилирование лопаток. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb).
 * **[Расчет и проектирование воздухоохладителя газотурбинной установки](https://github.com/mikiway902/HeatExchanger-Coursework)**
     * Сравнение семи поверхностей теплообмена, расчет потерь давления и моделирование в КОМПАС-3D. [Чертежи аппарата](https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/drawings/complete.pdf).
