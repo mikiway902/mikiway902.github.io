@@ -1,84 +1,76 @@
-# Резюме
+<h1 align="center">Резюме</h1>
 
-## Сладков Михаил Константинович
+<h2 align="center">Сладков Михаил Константинович</h2>
 
-**[Открыть резюме в PDF](https://mikiway902.github.io/resume.pdf)**
-
-### 📧 Способы связи
-
-* **Электронная почта** — [mikhail9022@yandex.ru](mailto:mikhail9022@yandex.ru)
-* **Мобильный телефон** — [+7 (993) 902-73-30](tel:+79939027330)
-* **GitHub** — [github.com/mikiway902](https://github.com/mikiway902)
-
----
-
-### 👨‍💻 О себе
-
-Учусь на 5-м курсе МГТУ им. Н. Э. Баумана. Изучаю проектирование авиационных газотурбинных двигателей и энергетических установок.
-
-Выполняю одномерные газодинамические расчёты компрессоров и турбин. По результатам расчётов строю трёхмерные модели деталей в КОМПАС-3D, T-FLEX CAD и Autodesk Inventor. В ANSYS Workbench применяю метод конечных элементов для анализа прочности и колебаний деталей, а в ANSYS Fluent моделирую течение газа.
-
-Мне интересно совмещать программирование и инженерию. На Python автоматизирую расчёты, сравниваю варианты конструкции и строю графики.
+<p align="center">
+  Способы связи:<br>
+  Электронная почта: <a href="mailto:mikhail9022@yandex.ru">mikhail9022@yandex.ru</a><br>
+  Мобильный телефон: <a href="tel:+79939027330">+7 (993) 902-73-30</a><br>
+  Репозиторий GitHub: <a href="https://github.com/mikiway902">https://github.com/mikiway902</a><br>
+  <a href="https://mikiway902.github.io/resume.pdf">Открыть резюме в PDF</a>
+</p>
 
 ---
 
-### 🎓 Образование
+**О себе:**
 
-**МГТУ им. Н. Э. Баумана** · Москва, 2022–2028
-
-* **Факультет** — «Энергетическое машиностроение»
-* **Специальность** — 24.05.02 «Проектирование авиационных и ракетных двигателей»
+Студент 5 курса МГТУ им. Н.Э. Баумана. Изучаю проектирование авиационных газотурбинных двигателей и энергетических установок. Автоматизирую на Python одномерные газодинамические расчеты компрессоров и турбин. Строю 3D-модели деталей и проверяю их прочность методом конечных элементов в ANSYS Workbench. В ANSYS Fluent моделирую течение газа.
 
 ---
 
-### 🛠️ Навыки и языки
+**Образование:**
 
-#### Инженерные навыки
-
-* **CAD** — КОМПАС-3D, Autodesk Inventor, T-FLEX CAD, Siemens NX
-* **CAE** — ANSYS Workbench (Static Structural, Fluent, Modal, Thermal)
-* **Вычислительные программы** — PTC Mathcad, MATLAB, Microsoft Excel
-
-#### Программирование
-
-* **Языки** — Python, SQL
-* **Библиотеки** — PyTorch, scikit-learn, NumPy, Matplotlib, pandas, openpyxl
-* **Базы данных** — SQLite
-
-#### Владение языками
-
-Русский — родной, английский — B2.
+МГТУ им. Н.Э. Баумана, факультет «Энергетическое машиностроение», специальность 24.05.02 «Проектирование авиационных и ракетных двигателей». Москва, 2022–2028 гг.
 
 ---
 
-### 🚀 Портфолио (Pet-проекты)
+**Навыки и языки:**
 
-Все проекты доступны в моем личном репозитории: **[github.com/mikiway902](https://github.com/mikiway902)**
+Инженерные навыки:<br>
+&emsp;&emsp;CAD-системы: КОМПАС-3D, Autodesk Inventor, T-FLEX CAD, Siemens NX, CadQuery.<br>
+&emsp;&emsp;CAE-системы: ANSYS Workbench (Static Structural, Fluent, Modal, Thermal).<br>
+Вычислительные программы: PTC Mathcad, MATLAB, MS Excel.<br>
+Языки программирования: Python, C++, SQL. Базы данных: PostgreSQL, SQLite.<br>
+&emsp;&emsp;Библиотеки: PyTorch, scikit-learn, NumPy, Matplotlib, pandas, openpyxl.<br>
+Работа с ИИ: создание и настройка ИИ-серверов и среды выполнения агентов (agent harness).<br>
+Русский язык (родной), английский язык (уровень B2).
 
-* **[Расчет и проектирование радиоуправляемого планера DLG](https://github.com/mikiway902/RC-DLG-Glider)**
-    * Расчет геометрии крыла размахом 1,98 м и построение 3D-модели из 13 деталей в CadQuery. [Расчет в Jupyter Notebook](https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb) · [Общий вид сборки](https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png).
-* **[Вычисление функции приведенной плотности потока массы газа](https://github.com/mikiway902/PyFlowDensityCalc)**
-    * Использование тензорных вычислений РуTorch, построение графиков.
-* **[Расчет параметров истечения газа из замкнутого объема](https://github.com/mikiway902/TankPressureCalc)**
-    * Расчет при избыточном внутреннем давлении, построение графиков.
-* **[Пэт-проект обучения нейронной сети для прогнозирования оценок винных сомелье](https://github.com/mikiway902/WinePriceProgTorch)**
-    * Использование библиотеки РуТоorch машинного обучения.
+---
 
-#### Курсовые проекты
+**Портфолио:** [https://mikiway902.github.io/](https://mikiway902.github.io/)
 
-* **[Расчет цикла одновального ТВД и проектирование двухступенчатой турбины](https://github.com/mikiway902/Turbinis-Curs)**
-    * Газодинамический расчет ступеней турбины, построение профилей лопаток и проверка прочности. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb).
-* **[Расчет и проектирование осевого компрессора](https://github.com/mikiway902/Compressors_Kurs_Final)**
-    * Подбор параметров компрессора, расчет 13 ступеней и профилирование лопаток. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb).
-* **[Расчет и проектирование воздухоохладителя газотурбинной установки](https://github.com/mikiway902/HeatExchanger-Coursework)**
-    * Сравнение семи поверхностей теплообмена, расчет потерь давления и моделирование в КОМПАС-3D. [Чертежи аппарата](https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/drawings/complete.pdf).
+Pet-проекты на GitHub:
+
+* [Расчет и проектирование радиоуправляемого планера DLG (3D-модель в CadQuery).](https://github.com/mikiway902/RC-DLG-Glider)
+* [Вычисление приведенной плотности потока массы газа с помощью тензоров PyTorch.](https://github.com/mikiway902/PyFlowDensityCalc)
+* [Расчет параметров истечения газа из замкнутого объема на Python (NumPy, Matplotlib).](https://github.com/mikiway902/TankPressureCalc)
+* [Нейросеть на PyTorch для прогноза оценок белого вина по его химическому составу.](https://github.com/mikiway902/WinePriceProgTorch)
+
+Курсовые проекты:
+
+* [Расчет цикла одновального ТВД и проектирование двухступенчатой турбины.](https://github.com/mikiway902/Turbinis-Curs)
+* [Расчет и проектирование осевого компрессора (13 ступеней, Python, КОМПАС-3D).](https://github.com/mikiway902/Compressors_Kurs_Final)
+* [Расчет и проектирование воздухоохладителя газотурбинной установки.](https://github.com/mikiway902/HeatExchanger-Coursework)
+
+<details>
+<summary>Описание проектов, расчёты и чертежи</summary>
+
+* **Планер DLG.** Крыло размахом 1,98 м и сборка из 13 деталей в CadQuery. [Расчёт в Jupyter](https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb) · [Общий вид сборки](https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png)
+* **Плотность потока газа.** Расчёт на сетке приведённых скоростей с помощью PyTorch и построение графиков.
+* **Истечение воздуха из бака.** Изменение давления и массового расхода во времени при избыточном начальном давлении.
+* **Оценка белого вина.** Обучение нейросети на PyTorch по 11 физико-химическим признакам.
+* **Двухступенчатая турбина.** Газодинамический расчёт ступеней, построение профилей лопаток и проверка прочности. [Расчёт в Jupyter](https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb)
+* **Осевой компрессор.** Подбор параметров, расчёт 13 ступеней и профилирование лопаток. [Расчёт в Jupyter](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb)
+* **Воздухоохладитель.** Сравнение семи поверхностей теплообмена, расчёт потерь давления и моделирование в КОМПАС-3D. [Чертежи аппарата](https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/drawings/complete.pdf)
+
+</details>
 
 <details>
 <summary><strong>Стек сайта и литература по проектам</strong></summary>
 
 ### Стек
 
-Резюме опубликовано на [GitHub Pages](https://mikiway902.github.io/). Текст, ссылки и стили страницы находятся в [index.md](index.md). Для разметки использован Markdown, для оформления заголовков — CSS.
+Резюме опубликовано на [GitHub Pages](https://mikiway902.github.io/). Текст и стили страницы находятся в [index.html](index.html). HTML и CSS воспроизводят оформление [резюме в PDF](resume.pdf). Для телефона и печати предусмотрены отдельные стили.
 
 ### Литература и материалы личных проектов
 
