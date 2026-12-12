@@ -70,3 +70,25 @@
     * Подбор параметров компрессора, расчет 13 ступеней и профилирование лопаток. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb).
 * **[Расчет и проектирование воздухоохладителя газотурбинной установки](https://github.com/mikiway902/HeatExchanger-Coursework)**
     * Сравнение семи поверхностей теплообмена, расчет потерь давления и моделирование в КОМПАС-3D. [Чертежи аппарата](https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/drawings/complete.pdf).
+
+<details>
+<summary><strong>Стек сайта и литература по проектам</strong></summary>
+
+### Стек
+
+Резюме опубликовано на [GitHub Pages](https://mikiway902.github.io/). Текст, ссылки и стили страницы находятся в [index.md](index.md). Для разметки использован Markdown, для оформления заголовков — CSS.
+
+### Литература и материалы личных проектов
+
+- **Планер.** Стелио Фрати, [*The Glider*](https://github.com/mikiway902/RC-DLG-Glider/blob/main/Good-glider-aerodin.pdf). Геометрия сечений и поляры XFOIL собраны в [каталоге профилей](https://github.com/mikiway902/RC-DLG-Glider/tree/main/airforls).
+- **Плотность потока газа.** А. А. Диментова, Ф. С. Рекстин, В. А. Рябов. [«Таблицы газодинамических функций»](https://github.com/mikiway902/PyFlowDensityCalc/blob/main/docs/Таблица%20ГДФ.pdf), 1966.
+- **Истечение воздуха из бака.** [Постановка задачи и допущения модели](https://github.com/mikiway902/TankPressureCalc/blob/main/docs/model.md) приведены рядом с кодом.
+- **Оценка белого вина.** P. Cortez и соавторы. [Набор данных Wine Quality](https://archive.ics.uci.edu/dataset/186/wine+quality), UCI, 2009.
+
+### Литература по курсовым проектам
+
+- **Турбина.** [Проверка расчёта по источникам](https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/BLISK_REVIEW.md) связывает расчёт цикла и ступеней с пособиями В. Е. Михальцева и В. Д. Молякова, а построение профиля — с пособием Л. В. Виноградова.
+- **Компрессор.** В. С. Бекнев. [«Расчет осевого компрессора»](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/docs/method.pdf), 1981.
+- **Воздухоохладитель.** [Пояснительная записка, с. 29](https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/report/report.pdf#page=29) содержит список пособий и справочников по теплообмену и гидравлическим сопротивлениям.
+
+</details>
