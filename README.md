@@ -2,6 +2,8 @@
 
 ## Сладков Михаил Константинович
 
+**[Открыть резюме в PDF](https://mikiway902.github.io/resume.pdf)**
+
 ### 📧 Способы связи
 
 * **Электронная почта** — [mikhail9022@yandex.ru](mailto:mikhail9022@yandex.ru)

@@ -14,6 +14,8 @@ lang: ru
 
 ## Сладков Михаил Константинович
 
+<a href="/resume.pdf" download="Резюме Сладков.pdf"><strong>Скачать резюме в PDF</strong></a>
+
 ### 📧 Способы связи
 
 * **Электронная почта** — [mikhail9022@yandex.ru](mailto:mikhail9022@yandex.ru)
