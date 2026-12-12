@@ -78,3 +78,5 @@ lang: ru
     * Подбор параметров компрессора, расчет 13 ступеней и профилирование лопаток. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb).
 * **[Расчет двухступенчатой турбины](https://github.com/mikiway902/Turbinis-Curs)**
     * Газодинамический расчет ступеней турбины, построение профилей лопаток и проверка прочности. [Расчет в Jupyter Notebook](https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb).
+* **[Расчет воздухоохладителя газотурбинной установки](https://github.com/mikiway902/HeatExchanger-Coursework)**
+    * Сравнение семи поверхностей теплообмена, расчет потерь давления и моделирование в КОМПАС-3D. [Чертежи аппарата](https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/drawings/complete.pdf).
