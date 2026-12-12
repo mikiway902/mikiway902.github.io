@@ -59,6 +59,8 @@
     * Использование тензорных вычислений РуTorch, построение графиков.
 * **[Расчет параметров истечения газа из замкнутого объема](https://github.com/mikiway902/TankPressureCalc)**
     * Расчет при избыточном внутреннем давлении, построение графиков.
+* **[Расчет и проектирование радиоуправляемого планера DLG](https://github.com/mikiway902/RC-DLG-Glider)**
+    * Расчет геометрии крыла размахом 1,98 м и построение 3D-модели из 13 деталей в CadQuery. [Расчет в Jupyter Notebook](https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb) · [Общий вид сборки](https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png).
 
 #### Курсовые проекты
 
