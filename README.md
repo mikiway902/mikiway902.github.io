@@ -27,11 +27,12 @@
 **Навыки и языки:**
 
 Инженерные навыки:<br>
-&emsp;&emsp;CAD-системы: КОМПАС-3D, Autodesk Inventor, T-FLEX CAD, Siemens NX, CadQuery.<br>
+&emsp;&emsp;CAD-системы: КОМПАС-3D, Autodesk Inventor, T-FLEX CAD, Siemens NX.<br>
+&emsp;&emsp;Автоматизация проектирования на Python: CadQuery, build123d.<br>
 &emsp;&emsp;CAE-системы: ANSYS Workbench (Static Structural, Fluent, Modal, Thermal).<br>
 Вычислительные программы: PTC Mathcad, MATLAB, MS Excel.<br>
 Языки программирования: Python, C++, SQL. Базы данных: PostgreSQL, SQLite.<br>
-&emsp;&emsp;Библиотеки: PyTorch, scikit-learn, NumPy, Matplotlib, pandas, openpyxl.<br>
+&emsp;&emsp;Библиотеки Python: NumPy, SciPy, pandas, Matplotlib, PyTorch, scikit-learn, openpyxl.<br>
 Работа с ИИ: создание и настройка ИИ-серверов и среды выполнения агентов (agent harness).<br>
 Русский язык (родной), английский язык (уровень B2).
 
@@ -41,26 +42,26 @@
 
 Pet-проекты на GitHub:
 
-* [Расчет и автоматическое моделирование радиоуправляемого планера DLG в CadQuery.](https://github.com/mikiway902/RC-DLG-Glider)
+* [Расчет и автоматическое моделирование радиоуправляемого планера DLG в Python (CadQuery).](https://github.com/mikiway902/RC-DLG-Glider)
 * [Вычисление приведенной плотности потока массы газа с помощью тензоров PyTorch.](https://github.com/mikiway902/PyFlowDensityCalc)
 * [Расчет параметров истечения газа из замкнутого объема на Python (NumPy, Matplotlib).](https://github.com/mikiway902/TankPressureCalc)
 * [Нейросеть на PyTorch для прогноза оценок белого вина по его химическому составу.](https://github.com/mikiway902/WinePriceProgTorch)
 
 Курсовые проекты:
 
-* [Расчет цикла одновального ТВД и проектирование двухступенчатой турбины.](https://github.com/mikiway902/Turbinis-Curs)
-* [Расчет и проектирование осевого компрессора (13 ступеней, Python, КОМПАС-3D).](https://github.com/mikiway902/Compressors_Kurs_Final)
+* [Расчет цикла одновального ТВД и проектирование двухступенчатой турбины (Python, КОМПАС-3D).](https://github.com/mikiway902/Turbinis-Curs)
+* [Расчет и проектирование осевого компрессора (Python, КОМПАС-3D).](https://github.com/mikiway902/Compressors_Kurs_Final)
 * [Расчет и проектирование воздухоохладителя газотурбинной установки.](https://github.com/mikiway902/HeatExchanger-Coursework)
 
 <details>
 <summary>Описание проектов, расчёты и чертежи</summary>
 
-* **Планер DLG.** Скрипт рассчитывает геометрию крыла размахом 1,98 м и автоматически строит в CadQuery 3D-модель планера из 13 деталей. [Расчёт в Jupyter](https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb) · [Общий вид сборки](https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png)
+* **Планер DLG.** Скрипт на Python рассчитывает геометрию крыла размахом 1,98 м и автоматически строит в CadQuery 3D-модель планера из 13 деталей. [Расчёт в Jupyter](https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb) · [Общий вид сборки](https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png)
 * **Плотность потока газа.** Расчёт на сетке приведённых скоростей с помощью PyTorch и построение графиков.
 * **Истечение воздуха из бака.** Изменение давления и массового расхода во времени при избыточном начальном давлении.
 * **Оценка белого вина.** Обучение нейросети на PyTorch по 11 физико-химическим признакам.
-* **Двухступенчатая турбина.** Газодинамический расчёт ступеней, построение профилей лопаток и проверка прочности. [Расчёт в Jupyter](https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb)
-* **Осевой компрессор.** Подбор параметров, расчёт 13 ступеней и профилирование лопаток. [Расчёт в Jupyter](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb)
+* **Двухступенчатая турбина.** Газодинамический расчёт ступеней и проверка прочности на Python, построение профилей лопаток и подготовка чертежей в КОМПАС-3D. [Расчёт в Jupyter](https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb)
+* **Осевой компрессор.** Подбор параметров компрессора, газодинамический расчёт ступеней и профилирование лопаток. [Расчёт в Jupyter](https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb)
 * **Воздухоохладитель.** Сравнение семи поверхностей теплообмена, расчёт потерь давления и моделирование в КОМПАС-3D. [Чертежи аппарата](https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/drawings/complete.pdf)
 
 </details>

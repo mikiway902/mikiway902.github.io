@@ -67,6 +67,15 @@
     .portfolio details ul { padding-left: 1.55em; }
     details li + li { margin-top: .5em; }
     [id] { scroll-margin-top: 1em; }
+    @media screen and (min-width: 861px), print {
+      .skills p { line-height: 1.22; }
+      .portfolio .projects {
+        padding-left: 2.61em;
+        font-size: .91667em;
+        line-height: 1.455;
+        letter-spacing: -.004em;
+      }
+    }
     @media screen and (max-width: 860px) {
       main { box-shadow: none; margin: 0 auto; padding: 2.5em 5.5vw; }
       body { background: white; }
@@ -137,11 +146,12 @@
     <section class="skills" id="навыки-и-языки">
       <h3 id="&#xfe0f;-навыки-и-языки">Навыки и языки:</h3>
       <p id="инженерные-навыки" class="indent">Инженерные навыки:</p>
-      <p class="sub">CAD-системы: КОМПАС-3D, Autodesk Inventor, T-FLEX CAD, Siemens NX, CadQuery.</p>
+      <p class="sub">CAD-системы: КОМПАС-3D, Autodesk Inventor, T-FLEX CAD, Siemens NX.</p>
+      <p class="sub">Автоматизация проектирования на Python: CadQuery, build123d.</p>
       <p class="sub">CAE-системы: ANSYS Workbench (Static Structural, Fluent, Modal, Thermal).</p>
       <p class="indent">Вычислительные программы: PTC Mathcad, MATLAB, MS Excel.</p>
       <p id="программирование" class="indent">Языки программирования: Python, C++, SQL. Базы данных: PostgreSQL, SQLite.</p>
-      <p class="sub">Библиотеки: PyTorch, scikit-learn, NumPy, Matplotlib, pandas, openpyxl.</p>
+      <p class="sub">Библиотеки Python: NumPy, SciPy, pandas, Matplotlib, PyTorch, scikit-learn, openpyxl.</p>
       <p class="indent">Работа с ИИ: создание и настройка ИИ-серверов и среды выполнения агентов (agent harness).</p>
       <p id="владение-языками" class="indent">Русский язык (родной), английский язык (уровень B2).</p>
     </section>
@@ -150,26 +160,26 @@
       <h3 id="портфолио">Портфолио: <a href="https://mikiway902.github.io/">https://mikiway902.github.io/</a></h3>
       <p class="indent">Pet-проекты на GitHub:</p>
       <ul class="projects">
-        <li><a href="https://github.com/mikiway902/RC-DLG-Glider">Расчет и автоматическое моделирование радиоуправляемого планера DLG в CadQuery.</a></li>
+        <li><a href="https://github.com/mikiway902/RC-DLG-Glider">Расчет и автоматическое моделирование радиоуправляемого планера DLG в Python (CadQuery).</a></li>
         <li><a href="https://github.com/mikiway902/PyFlowDensityCalc">Вычисление приведенной плотности потока массы газа с помощью тензоров PyTorch.</a></li>
         <li><a href="https://github.com/mikiway902/TankPressureCalc">Расчет параметров истечения газа из замкнутого объема на Python (NumPy, Matplotlib).</a></li>
         <li><a href="https://github.com/mikiway902/WinePriceProgTorch">Нейросеть на PyTorch для прогноза оценок белого вина по его химическому составу.</a></li>
       </ul>
       <p id="курсовые-проекты" class="indent">Курсовые проекты:</p>
       <ul class="projects">
-        <li><a href="https://github.com/mikiway902/Turbinis-Curs">Расчет цикла одновального ТВД и проектирование двухступенчатой турбины.</a></li>
-        <li><a href="https://github.com/mikiway902/Compressors_Kurs_Final">Расчет и проектирование осевого компрессора (13 ступеней, Python, КОМПАС-3D).</a></li>
+        <li><a href="https://github.com/mikiway902/Turbinis-Curs">Расчет цикла одновального ТВД и проектирование двухступенчатой турбины (Python, КОМПАС-3D).</a></li>
+        <li><a href="https://github.com/mikiway902/Compressors_Kurs_Final">Расчет и проектирование осевого компрессора (Python, КОМПАС-3D).</a></li>
         <li><a href="https://github.com/mikiway902/HeatExchanger-Coursework">Расчет и проектирование воздухоохладителя газотурбинной установки.</a></li>
       </ul>
       <details>
         <summary>Описание проектов, расчёты и чертежи</summary>
         <ul>
-          <li><strong>Планер DLG.</strong> Скрипт рассчитывает геометрию крыла размахом 1,98 м и автоматически строит в CadQuery 3D-модель планера из 13 деталей. <a href="https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb">Расчёт в Jupyter</a> · <a href="https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png">Общий вид сборки</a></li>
+          <li><strong>Планер DLG.</strong> Скрипт на Python рассчитывает геометрию крыла размахом 1,98 м и автоматически строит в CadQuery 3D-модель планера из 13 деталей. <a href="https://github.com/mikiway902/RC-DLG-Glider/blob/main/main.ipynb">Расчёт в Jupyter</a> · <a href="https://github.com/mikiway902/RC-DLG-Glider/blob/main/docs/readme/assembly.png">Общий вид сборки</a></li>
           <li><strong>Плотность потока газа.</strong> Расчёт на сетке приведённых скоростей с помощью PyTorch и построение графиков.</li>
           <li><strong>Истечение воздуха из бака.</strong> Изменение давления и массового расхода во времени при избыточном начальном давлении.</li>
           <li><strong>Оценка белого вина.</strong> Обучение нейросети на PyTorch по 11 физико-химическим признакам.</li>
-          <li><strong>Двухступенчатая турбина.</strong> Газодинамический расчёт ступеней, построение профилей лопаток и проверка прочности. <a href="https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb">Расчёт в Jupyter</a></li>
-          <li><strong>Осевой компрессор.</strong> Подбор параметров, расчёт 13 ступеней и профилирование лопаток. <a href="https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb">Расчёт в Jupyter</a></li>
+          <li><strong>Двухступенчатая турбина.</strong> Газодинамический расчёт ступеней и проверка прочности на Python, построение профилей лопаток и подготовка чертежей в КОМПАС-3D. <a href="https://github.com/mikiway902/Turbinis-Curs/blob/main/General%20Calc/TVD_1CBK_2st_10000h-General-changes-wide2.ipynb">Расчёт в Jupyter</a></li>
+          <li><strong>Осевой компрессор.</strong> Подбор параметров компрессора, газодинамический расчёт ступеней и профилирование лопаток. <a href="https://github.com/mikiway902/Compressors_Kurs_Final/blob/main/My_compres_final_miki.ipynb">Расчёт в Jupyter</a></li>
           <li><strong>Воздухоохладитель.</strong> Сравнение семи поверхностей теплообмена, расчёт потерь давления и моделирование в КОМПАС-3D. <a href="https://github.com/mikiway902/HeatExchanger-Coursework/blob/main/drawings/complete.pdf">Чертежи аппарата</a></li>
         </ul>
       </details>
