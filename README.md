@@ -32,7 +32,7 @@
 &emsp;&emsp;CAE-системы: ANSYS Workbench (Static Structural, Fluent, Modal, Thermal).<br>
 Вычислительные программы: PTC Mathcad, MATLAB, MS Excel.<br>
 Языки программирования: Python, C++, SQL. Базы данных: PostgreSQL, SQLite.<br>
-&emsp;&emsp;Библиотеки Python: NumPy, SciPy, pandas, Matplotlib, PyTorch, scikit-learn, openpyxl.<br>
+&emsp;&emsp;Библиотеки Python: CadQuery, build123d, NumPy, SciPy, pandas, Matplotlib, PyTorch, scikit-learn, openpyxl.<br>
 Работа с ИИ: создание и настройка ИИ-серверов и среды выполнения агентов (agent harness).<br>
 Русский язык (родной), английский язык (уровень B2).
 
